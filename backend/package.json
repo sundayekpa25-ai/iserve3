@@ -1,0 +1,26 @@
+```json
+{
+    "name": "lagos-service-booking-backend",
+    "version": "1.0.0",
+    "description": "Backend API for Lagos Daily Service Booking Platform",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "seed": "node seed/seedAdmin.js",
+        "dev": "nodemon server.js"
+    },
+    "dependencies": {
+        "bcrypt": "^5.1.0",
+        "cors": "^2.8.5",
+        "dotenv": "^10.0.0",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.0",
+        "pg": "^8.10.0",
+        "pg-hstore": "^2.3.4",
+        "sequelize": "^6.31.1"
+    },
+    "devDependencies": {
+        "nodemon": "^2.0.22"
+    }
+}
+```
